@@ -1,7 +1,7 @@
 <script setup>
-import HeroSection from '@/components/HeroSection.vue'
-import HomecCta from '@/components/HomecCta.vue';
-import HomeFeatures from '@/components/HomeFeatures.vue';
+import HeroSection from "@/components/HeroSection.vue";
+import HomecCta from "@/components/projectgrid.vue";
+import Techstack from "@/components/techstack.vue";
 </script>
 
 <template>
@@ -9,7 +9,7 @@ import HomeFeatures from '@/components/HomeFeatures.vue';
     <HeroSection />
   </div>
   <div class="features">
-    <HomeFeatures />
+    <Techstack />
   </div>
   <div class="cta">
     <HomecCta />
